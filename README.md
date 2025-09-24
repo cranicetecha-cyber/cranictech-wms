@@ -1,0 +1,2 @@
+# cranictech-wms
+workplace management
